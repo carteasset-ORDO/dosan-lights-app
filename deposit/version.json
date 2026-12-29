@@ -1,7 +1,7 @@
 {
- "code": 101,
- "name": "1.1",
- "note": "첫 버전",
- "file": "dosan_deposit_tab_v1_1.apk",
- "sha256": "b51a0806854c291a931926b17cf23ad96ed56eead899e1267d1efe9c08558811"
+ "code": 102,
+ "name": "1.2",
+ "note": "쌓인 입금을 한 창에 모두 보기 · 시각 크게",
+ "file": "dosan_deposit_tab_v1_2.apk",
+ "sha256": "6c82bc7ec71992acf35334e4d3b753e9add346511039b96085bf37e8bfef1048"
 }
